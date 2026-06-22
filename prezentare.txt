@@ -1,0 +1,16 @@
+Sarcina: Explicati pe scurt, in propriile cuvinte (maxim 2 propozitii pentru fiecare), urmatoarele concepte:
+
+1. Git vs. GitHub (Care este diferenta principala?)
+2. Commit (Ce reprezinta el in istoria proiectului?)
+3. Pull Request (Cui ii cerem si ce ii cerem prin aceasta actiune?)
+
+
+
+1. Git vs. GitHub
+Git e programul instalat local care urmareste modificarile din cod. GitHub e platforma online unde urci repo-ul ca sa fie accesibil altora.
+
+2. Commit
+Un checkpoint salvat in istoria proiectului, cu un mesaj atasat. Poti reveni oricand la orice commit anterior.
+
+3. Pull Request
+Cerere catre proprietarul repo-ului: "am facut modificari pe branch-ul meu, te rog sa le revizuiesti si sa le integrezi in main." E mecanismul de code review pe GitHub.
